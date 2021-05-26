@@ -5,6 +5,6 @@ Dies ist eine Steuerung für Heizungssystem mit einem Brenner, einer Speicher- u
 ## Features:
 --> Puffertemperaturgesteuert
 --> Vorrangschaltung (Heizkreispumpe bleibt aus, bis eine gewisse Brauchwassertemperatur erreicht ist)
---> Sommer-/Winterbetriebsschaltung
+--> Sommer-/Winterbetriebsschaltung (per Knopfdruck)
 --> Anzeige der Heizmodi im LCD-Display
 --> Abschaltung der Heizung bei Überladung des Puffers und Zwangskühlung.
